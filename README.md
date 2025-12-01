@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Módulo de Reportes del Negocio</title>
+    <title>Módulo de Reportes - Concesionaria de Autos</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         * {
@@ -26,7 +26,7 @@
         }
 
         header {
-            background: linear-gradient(135deg, #2c3e50, #4a6491);
+            background: linear-gradient(135deg, #2c3e50, #c0392b);
             color: white;
             padding: 25px 0;
             border-radius: 10px;
@@ -90,7 +90,7 @@
         }
 
         .card-header {
-            background: linear-gradient(135deg, #3498db, #2c3e50);
+            background: linear-gradient(135deg, #e74c3c, #c0392b);
             color: white;
             padding: 18px 20px;
             display: flex;
@@ -288,8 +288,8 @@
         <header>
             <div class="header-content">
                 <div class="logo">
-                    <i class="fas fa-chart-line"></i>
-                    <h1>Módulo de Reportes del Negocio</h1>
+                    <i class="fas fa-car"></i>
+                    <h1>Módulo de Reportes - Concesionaria de Autos</h1>
                 </div>
                 <div class="user-info">
                     <i class="fas fa-user-circle"></i>
@@ -300,7 +300,6 @@
 
         <main>
             <div class="dashboard">
-                <!-- Resumen de Ventas -->
                 <div class="card">
                     <div class="card-header">
                         <h2><i class="fas fa-chart-bar"></i> Resumen de Ventas</h2>
@@ -320,33 +319,33 @@
                         <div class="metric-card">
                             <div>
                                 <div class="metric-label">Ventas Totales</div>
-                                <div class="metric-value">$245,680</div>
+                                <div class="metric-value">$4,245,680</div>
                             </div>
                             <i class="fas fa-dollar-sign" style="font-size: 2rem; color: #27ae60;"></i>
                         </div>
                         <div class="chart-placeholder">
-                            Gráfico de tendencia de ventas (no funcional)
+                            Gráfico de tendencia de ventas de automóviles (no funcional)
                         </div>
                         <table class="data-table">
                             <tr>
                                 <th>Vendedor</th>
                                 <th>Ventas</th>
-                                <th>% Meta</th>
+                                <th>Unidades</th>
                             </tr>
                             <tr>
                                 <td>María González</td>
-                                <td>$68,450</td>
-                                <td>112%</td>
+                                <td>$1,245,800</td>
+                                <td>28</td>
                             </tr>
                             <tr>
                                 <td>Carlos López</td>
-                                <td>$54,320</td>
-                                <td>98%</td>
+                                <td>$985,450</td>
+                                <td>22</td>
                             </tr>
                             <tr>
                                 <td>Ana Martínez</td>
-                                <td>$48,760</td>
-                                <td>105%</td>
+                                <td>$876,320</td>
+                                <td>19</td>
                             </tr>
                         </table>
                     </div>
@@ -359,10 +358,9 @@
                     </div>
                 </div>
 
-                <!-- Desempeño de productos -->
                 <div class="card">
                     <div class="card-header">
-                        <h2><i class="fas fa-box-open"></i> Desempeño de Productos</h2>
+                        <h2><i class="fas fa-car-side"></i> Desempeño de Modelos</h2>
                         <i class="fas fa-ellipsis-v"></i>
                     </div>
                     <div class="card-body">
@@ -378,56 +376,57 @@
                             <div class="filter-item">
                                 <label for="category">Categoría:</label>
                                 <select id="category">
-                                    <option>Todas</option>
-                                    <option>Electrónica</option>
-                                    <option>Hogar</option>
-                                    <option>Ropa</option>
+                                    <option>Todos</option>
+                                    <option>Sedán</option>
+                                    <option>SUV</option>
+                                    <option>Pickup</option>
+                                    <option>Deportivo</option>
                                 </select>
                             </div>
                         </div>
-                        <h3>Productos Más Vendidos</h3>
+                        <h3>Modelos Más Vendidos</h3>
                         <table class="data-table">
                             <tr>
-                                <th>Producto</th>
+                                <th>Modelo</th>
                                 <th>Unidades</th>
                                 <th>Margen</th>
                             </tr>
                             <tr>
-                                <td>Smartphone X10</td>
-                                <td>1,245</td>
-                                <td>32%</td>
+                                <td>Toyota Corolla</td>
+                                <td>45</td>
+                                <td>18%</td>
                             </tr>
                             <tr>
-                                <td>Laptop Pro 15"</td>
-                                <td>856</td>
-                                <td>28%</td>
+                                <td>Ford Ranger</td>
+                                <td>38</td>
+                                <td>22%</td>
                             </tr>
                             <tr>
-                                <td>Auriculares BT</td>
-                                <td>2,134</td>
-                                <td>45%</td>
+                                <td>Hyundai Tucson</td>
+                                <td>32</td>
+                                <td>16%</td>
                             </tr>
                         </table>
-                        <h3>Productos de Baja Rotación</h3>
+                        <h3>Modelos de Baja Rotación</h3>
                         <table class="data-table">
                             <tr>
-                                <th>Producto</th>
+                                <th>Modelo</th>
                                 <th>Unidades</th>
-                                <th>Días Inventario</th>
+                                <th>Días en Inventario</th>
                             </tr>
                             <tr>
-                                <td>Cámara Vintage</td>
-                                <td>23</td>
+                                <td>Mazda MX-5</td>
+                                <td>3</td>
                                 <td>156</td>
                             </tr>
                             <tr>
-                                <td>Reproductor CD</td>
-                                <td>18</td>
+                                <td>Subaru BRZ</td>
+                                <td>2</td>
                                 <td>210</td>
                             </tr>
                             <tr>
-                                <td>Tablet Modelo Z</td>
-                                <td>42</td>
+                                <td>Chevrolet Camaro</td>
+                                <td>4</td>
                                 <td>98</td>
                             </tr>
                         </table>
@@ -442,7 +441,6 @@
                     </div>
                 </div>
 
-                <!-- Análisis de Clientes -->
                 <div class="card">
                     <div class="card-header">
                         <h2><i class="fas fa-users"></i> Análisis de Clientes</h2>
@@ -460,7 +458,7 @@
                             </div>
                             <div class="filter-item">
                                 <label for="minPurchase">Compra Mínima:</label>
-                                <input type="number" id="minPurchase" value="100">
+                                <input type="number" id="minPurchase" value="25000">
                             </div>
                         </div>
                         <div class="chart-placeholder">
@@ -470,25 +468,25 @@
                             <tr>
                                 <th>Cliente</th>
                                 <th>Total Comprado</th>
-                                <th>Frecuencia</th>
+                                <th>Vehículos</th>
                                 <th>Tipo</th>
                             </tr>
                             <tr>
-                                <td>Empresa XYZ</td>
-                                <td>$45,680</td>
-                                <td>Alta</td>
+                                <td>Empresa Logística S.A.</td>
+                                <td>$685,400</td>
+                                <td>15</td>
                                 <td>Recurrente</td>
                             </tr>
                             <tr>
                                 <td>Juan Pérez</td>
-                                <td>$12,450</td>
-                                <td>Media</td>
+                                <td>$245,800</td>
+                                <td>4</td>
                                 <td>Recurrente</td>
                             </tr>
                             <tr>
                                 <td>Nuevo Cliente S.A.</td>
-                                <td>$8,900</td>
-                                <td>Baja</td>
+                                <td>$189,500</td>
+                                <td>3</td>
                                 <td>Nuevo</td>
                             </tr>
                         </table>
@@ -503,7 +501,6 @@
                     </div>
                 </div>
 
-                <!-- Estado de Inventario -->
                 <div class="card">
                     <div class="card-header">
                         <h2><i class="fas fa-warehouse"></i> Estado de Inventario</h2>
@@ -513,49 +510,49 @@
                         <div class="metric-card">
                             <div>
                                 <div class="metric-label">Valor Total del Inventario</div>
-                                <div class="metric-value">$1,245,800</div>
+                                <div class="metric-value">$8,745,800</div>
                             </div>
-                            <i class="fas fa-boxes" style="font-size: 2rem; color: #3498db;"></i>
+                            <i class="fas fa-car" style="font-size: 2rem; color: #3498db;"></i>
                         </div>
                         <h3>Stock Bajo</h3>
                         <table class="data-table">
                             <tr>
-                                <th>Producto</th>
+                                <th>Modelo</th>
                                 <th>Stock Actual</th>
                                 <th>Stock Mínimo</th>
                                 <th>Estado</th>
                             </tr>
                             <tr>
-                                <td>Smartphone X10</td>
-                                <td>15</td>
-                                <td>25</td>
+                                <td>Toyota Corolla</td>
+                                <td>2</td>
+                                <td>5</td>
                                 <td><span class="status-indicator status-low"></span>Bajo</td>
                             </tr>
                             <tr>
-                                <td>Tablet Pro 12"</td>
-                                <td>8</td>
-                                <td>20</td>
+                                <td>Ford Ranger</td>
+                                <td>3</td>
+                                <td>6</td>
                                 <td><span class="status-indicator status-low"></span>Bajo</td>
                             </tr>
                         </table>
                         <h3>Sobrestock</h3>
                         <table class="data-table">
                             <tr>
-                                <th>Producto</th>
+                                <th>Modelo</th>
                                 <th>Stock Actual</th>
                                 <th>Stock Máximo</th>
                                 <th>Estado</th>
                             </tr>
                             <tr>
-                                <td>Cámara Vintage</td>
-                                <td>156</td>
-                                <td>50</td>
+                                <td>Mazda MX-5</td>
+                                <td>8</td>
+                                <td>4</td>
                                 <td><span class="status-indicator status-high"></span>Alto</td>
                             </tr>
                             <tr>
-                                <td>Reproductor CD</td>
-                                <td>89</td>
-                                <td>30</td>
+                                <td>Subaru BRZ</td>
+                                <td>7</td>
+                                <td>3</td>
                                 <td><span class="status-indicator status-high"></span>Alto</td>
                             </tr>
                         </table>
@@ -570,7 +567,6 @@
                     </div>
                 </div>
 
-                <!-- Histórico de Facturación -->
                 <div class="card">
                     <div class="card-header">
                         <h2><i class="fas fa-file-invoice-dollar"></i> Histórico de Facturación</h2>
@@ -583,7 +579,7 @@
                                 <select id="docType">
                                     <option>Todos</option>
                                     <option>Facturas</option>
-                                    <option>Tickets</option>
+                                    <option>Contratos</option>
                                 </select>
                             </div>
                             <div class="filter-item">
@@ -601,28 +597,32 @@
                                 <th>N° Documento</th>
                                 <th>Fecha</th>
                                 <th>Cliente</th>
+                                <th>Vehículo</th>
                                 <th>Monto</th>
                                 <th>Estado</th>
                             </tr>
                             <tr>
                                 <td>FAC-2023-001245</td>
                                 <td>15/10/2023</td>
-                                <td>Empresa XYZ</td>
-                                <td>$12,450</td>
+                                <td>Empresa Logística S.A.</td>
+                                <td>Ford Ranger XLT</td>
+                                <td>$45,800</td>
                                 <td>Pagada</td>
                             </tr>
                             <tr>
                                 <td>FAC-2023-001246</td>
                                 <td>16/10/2023</td>
                                 <td>Juan Pérez</td>
-                                <td>$8,760</td>
+                                <td>Toyota Corolla SE</td>
+                                <td>$28,760</td>
                                 <td>Pagada</td>
                             </tr>
                             <tr>
                                 <td>FAC-2023-001247</td>
                                 <td>18/10/2023</td>
                                 <td>Nuevo Cliente S.A.</td>
-                                <td>$15,230</td>
+                                <td>Hyundai Tucson Limited</td>
+                                <td>$35,230</td>
                                 <td>Pendiente</td>
                             </tr>
                         </table>
@@ -639,7 +639,6 @@
                     </div>
                 </div>
 
-                <!-- Análisis de Devoluciones -->
                 <div class="card">
                     <div class="card-header">
                         <h2><i class="fas fa-undo-alt"></i> Análisis de Devoluciones</h2>
@@ -649,41 +648,41 @@
                         <div class="metric-card">
                             <div>
                                 <div class="metric-label">Tasa de Devolución</div>
-                                <div class="metric-value">3.2%</div>
+                                <div class="metric-value">1.8%</div>
                             </div>
                             <i class="fas fa-percentage" style="font-size: 2rem; color: #e74c3c;"></i>
                         </div>
                         <div class="metric-card">
                             <div>
                                 <div class="metric-label">Costo Total Devoluciones</div>
-                                <div class="metric-value">$7,860</div>
+                                <div class="metric-value">$78,600</div>
                             </div>
                             <i class="fas fa-dollar-sign" style="font-size: 2rem; color: #e74c3c;"></i>
                         </div>
                         <table class="data-table">
                             <tr>
-                                <th>Producto</th>
+                                <th>Vehículo</th>
                                 <th>Devoluciones</th>
                                 <th>Motivo Principal</th>
                                 <th>Costo</th>
                             </tr>
                             <tr>
-                                <td>Smartphone X10</td>
-                                <td>24</td>
-                                <td>Defecto de fábrica</td>
-                                <td>$4,320</td>
+                                <td>Ford Focus Titanium</td>
+                                <td>3</td>
+                                <td>Problemas mecánicos</td>
+                                <td>$42,300</td>
                             </tr>
                             <tr>
-                                <td>Auriculares BT</td>
-                                <td>18</td>
-                                <td>No satisface expectativas</td>
-                                <td>$1,240</td>
+                                <td>Nissan Sentra SR</td>
+                                <td>2</td>
+                                <td>Defectos de pintura</td>
+                                <td>$24,800</td>
                             </tr>
                             <tr>
-                                <td>Laptop Pro 15"</td>
-                                <td>12</td>
-                                <td>Daño en transporte</td>
-                                <td>$2,300</td>
+                                <td>Chevrolet Onix</td>
+                                <td>1</td>
+                                <td>Fallas eléctricas</td>
+                                <td>$11,500</td>
                             </tr>
                         </table>
                     </div>
@@ -699,9 +698,5 @@
         </main>
 
         <footer>
-            <p>Módulo de Reportes del Negocio - Sistema de Gestión Empresarial</p>
-            <p>© 2023 Todos los derechos reservados</p>
-        </footer>
-    </div>
-</body>
-</html>
+            <p>Módulo de Reportes - Concesionaria de Autos "AutoPremium"</p>
+            <p>© 2023 Todos
