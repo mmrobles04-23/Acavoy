@@ -300,7 +300,6 @@
 
         <main>
             <div class="dashboard">
-                <!-- Resumen de Ventas -->
                 <div class="card">
                     <div class="card-header">
                         <h2><i class="fas fa-chart-bar"></i> Resumen de Ventas</h2>
@@ -359,7 +358,6 @@
                     </div>
                 </div>
 
-                <!-- Desempeño de Modelos -->
                 <div class="card">
                     <div class="card-header">
                         <h2><i class="fas fa-car-side"></i> Desempeño de Modelos</h2>
@@ -443,7 +441,6 @@
                     </div>
                 </div>
 
-                <!-- Análisis de Clientes -->
                 <div class="card">
                     <div class="card-header">
                         <h2><i class="fas fa-users"></i> Análisis de Clientes</h2>
@@ -504,7 +501,6 @@
                     </div>
                 </div>
 
-                <!-- Estado de Inventario -->
                 <div class="card">
                     <div class="card-header">
                         <h2><i class="fas fa-warehouse"></i> Estado de Inventario</h2>
@@ -571,7 +567,6 @@
                     </div>
                 </div>
 
-                <!-- Histórico de Facturación -->
                 <div class="card">
                     <div class="card-header">
                         <h2><i class="fas fa-file-invoice-dollar"></i> Histórico de Facturación</h2>
@@ -644,7 +639,6 @@
                     </div>
                 </div>
 
-                <!-- Análisis de Devoluciones -->
                 <div class="card">
                     <div class="card-header">
                         <h2><i class="fas fa-undo-alt"></i> Análisis de Devoluciones</h2>
@@ -705,8 +699,4 @@
 
         <footer>
             <p>Módulo de Reportes - Concesionaria de Autos "AutoPremium"</p>
-            <p>© 2023 Todos los derechos reservados</p>
-        </footer>
-    </div>
-</body>
-</html>
+            <p>© 2023 Todos
